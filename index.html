@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to Cursor Navarro</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 600px;
+      margin: 3rem auto;
+      padding: 1.5rem;
+      text-align: center;
+    }
+    h1 {
+      color: #2563eb;
+      margin-bottom: 1rem;
+    }
+    .about-box {
+      background: #f1f5f9;
+      border-radius: 8px;
+      padding: 1.5rem;
+      margin-top: 1.5rem;
+      text-align: left;
+      display: none;
+    }
+    .about-box.visible {
+      display: block;
+    }
+    button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 0.75rem 1.5rem;
+      font-size: 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #1d4ed8;
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to Cursor Navarro</h1>
+  <p>Click the button below to learn a bit about me.</p>
+  <button type="button" id="about-btn">About me</button>
+  <div class="about-box" id="about-box">
+    <h2>About me</h2>
+    <p>Edit this in <code>index.html</code> and write something about yourself: your interests, what you're learning, or why you're using Cursor.</p>
+  </div>
+
+  <script>
+    document.getElementById('about-btn').addEventListener('click', function () {
+      document.getElementById('about-box').classList.toggle('visible');
+    });
+  </script>
+</body>
+</html>
